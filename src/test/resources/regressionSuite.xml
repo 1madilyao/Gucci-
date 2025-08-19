@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <!--listener class-name="com.demoqa.listeners.ScreenshotListener"/-->
+        <!--listener class-name="com.demoqa.listeners.CsvListener"/-->
+    </listeners>
+
+    <test name="RegressionTests" verbose="2" preserve-order="true">
+        <classes>
+            <class name="demoqa.homework.WaitExamples">
+                <methods>
+                    <include name="testHM"/>
+                </methods>
+            </class>
+            <class name="demoqa.alertsWindows.IframeTest">
+                <methods>
+                    <include name="iframeTest"/>
+                </methods>
+            </class>
+            <class name="demoqa.alertsWindows.WindowsTabsTest">
+                <methods>
+                    <include name="testWindowTab"/>
+                </methods>
+            </class>
+            <class name="demoqa.elements.ButtonsTest">
+                <methods>
+                    <include name="buttonsTest"/>
+                </methods>
+            </class>
+            <class name="demoqa.elements.CheckBoxTest">
+                <methods>
+                    <include name="checkBoxTest"/>
+                </methods>
+            </class>
+            <class name="demoqa.elements.LoginTest">
+                <methods>
+                    <include name="positiveLoginTest"/>
+                    <include name="negativeLoginTest"/>
+                </methods>
+            </class>
+            <class name="demoqa.elements.TextBoxTest">
+                <methods>
+                    <include name="textBoxTest"/>
+                </methods>
+            </class>
+            <class name="demoqa.practiceform.PracticeFormTest">
+                <methods>
+                    <include name="dateOfBirthTest"/>
+                </methods>
+            </class>
+            <class name="demoqa.widgets.SelectMenuTest">
+                <methods>
+                    <include name="selectMenuTest"/>
+                    <include name="SelectOneAndValueTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
